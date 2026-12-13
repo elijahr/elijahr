@@ -42,4 +42,4 @@ Elsewhere I've merged fixes into the Nim compiler's type system and code generat
 ### Away from keyboard
 I garden indoors and out, get around by bike, DJ, produce house & techno music, and love to dance. I'm also teaching myself to weld, and I like designing and 3D-printing useful things.
 
-Want to talk shop? [LinkedIn](https://www.linkedin.com/in/elijahru) · elijahr@gmail.com · [CV](https://elijahr.github.io/cv)
+Want to talk shop? [LinkedIn](https://www.linkedin.com/in/elijahru) · elijahr@gmail.com · [CV](https://elijahr.github.io/cv) · [Support on Ko-fi](https://ko-fi.com/axiomantic)
